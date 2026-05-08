@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Email Fraud Detection</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<button id="themeBtn" class="theme-toggle">🌙</button>
+
+<div class="container">
+    <h1>AI Email Fraud Detection</h1>
+
+    <textarea id="emailInput" placeholder="Paste suspicious email here..."></textarea>
+
+    <div class="button-group">
+        <button type="button" id="analyzeBtn">Analyze Email</button>
+        <button type="button" id="copyBtn" onclick="copyResult()">Copy Result</button>
+    </div>
+
+    <div class="result" id="result">
+        Results will appear here
+    </div>
+
+    <div class="dashboard">
+        <h2>Cybersecurity Analytics Dashboard</h2>
+        
+        <div class="stats">
+            <div class="card">
+                <h3>Total Scans</h3>
+                <p id="totalEmails" class="stat-number">0</p>
+            </div>
+            <div class="card fraud-card">
+                <h3>Fraud Emails</h3>
+                <p id="fraudEmails" class="stat-number">0</p>
+            </div>
+            <div class="card safe-card">
+                <h3>Safe Emails</h3>
+                <p id="safeEmails" class="stat-number">0</p>
+            </div>
+        </div>
+
+        <div class="charts-layout">
+            <div class="chart-container">
+                <h3>Classification Ratio</h3>
+                <canvas id="pieChart"></canvas>
+            </div>
+            <div class="chart-container">
+                <h3>Scan Distribution</h3>
+                <canvas id="barChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <div class="history-section">
+        <h2>Recent Email History</h2>
+        <div id="history"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+    // Event listener bound to trigger the API logic cleanly
+    document.getElementById("analyzeBtn").addEventListener("click", function() {
+        checkEmail();
+    });
+</script>
+</body>
+</html>

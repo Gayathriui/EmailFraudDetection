@@ -1,0 +1,14 @@
+{
+  "name": "emailfrauddetection",
+  "version": "1.0.0",
+  "description": "AI Email Fraud Detection Desktop App",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "Gayathri",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^30.0.0"
+  }
+}
